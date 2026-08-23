@@ -19,7 +19,10 @@ if [[ $(uname) == "Darwin" ]]; then
 fi
 
 # Added by Toolbox App
-export PATH="$PATH:/Users/sean/Library/Application Support/JetBrains/Toolbox/scripts"
+export PATH="$PATH:/home/sean/.local/share/JetBrains/Toolbox/scripts"
 
 eval "$(/opt/homebrew/bin/mise activate zsh --shims)"
 [[ -o interactive ]] || export JAVA_HOME="$(/opt/homebrew/bin/mise where java 2>/dev/null)"
+
+# Added by Antigravity CLI installer
+export PATH="/home/sean/.local/bin:$PATH"

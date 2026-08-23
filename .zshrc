@@ -90,6 +90,8 @@ for f in "$HOME/.aliases" "$HOME/.dockerfunc" "$HOME/.functions"; do
 done
 unset f
 
+export SSH_AUTH_SOCK=~/.1password/agent.sock
+
 [ -f $(brew --prefix)/etc/profile.d/autojump.sh ] && . $(brew --prefix)/etc/profile.d/autojump.sh
 
 eval "$(direnv hook zsh)"
@@ -104,3 +106,6 @@ fi
 if command -v op &>/dev/null; then
   eval "$(op completion zsh)"
 fi
+
+# Added by Antigravity CLI installer
+export PATH="/home/sean/.local/bin:$PATH"
