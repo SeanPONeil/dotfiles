@@ -1,8 +1,6 @@
 mattmc3/ez-compinit
 zsh-users/zsh-completions kind:fpath path:src
 zpm-zsh/clipboard
-lukechilds/zsh-nvm
-matthieusb/zsh-sdkman
 
 ahmetb/kubectx path:completion kind:fpath
 
@@ -10,7 +8,6 @@ getantidote/use-omz
 ohmyzsh/ohmyzsh path:lib
 ohmyzsh/ohmyzsh path:plugins/extract
 ohmyzsh/ohmyzsh path:plugins/colored-man-pages
-ohmyzsh/ohmyzsh path:plugins/sdk
 ohmyzsh/ohmyzsh path:plugins/starship
 ohmyzsh/ohmyzsh path:plugins/aws
 ohmyzsh/ohmyzsh path:plugins/dotenv

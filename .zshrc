@@ -37,6 +37,7 @@ export PATH=$PATH:~/go/bin
 export GO111MODULE=on
 export GOPRIVATE=gitlab.logicgate.com,gitlab.logicgate.dev
 
+
 [ -f ~/.kube/clusters ] && export KUBECONFIG=$(find ~/.kube/clusters -type f | tr '\n' ':' | sed 's/:$//')
 export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 
@@ -92,6 +93,7 @@ unset f
 [ -f $(brew --prefix)/etc/profile.d/autojump.sh ] && . $(brew --prefix)/etc/profile.d/autojump.sh
 
 eval "$(direnv hook zsh)"
+eval "$(mise activate zsh)"
 
 alias j!=jbang
 

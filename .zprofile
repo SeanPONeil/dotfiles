@@ -8,6 +8,7 @@ export TZ='America/Detroit'
 
 export NEO4J_USERNAME=neo4j
 export NEO4J_PASSWORD=localhost
+export NEO4J_DATABASE=neo4j
 
 if [[ $(uname) == "Linux" ]]; then
  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
@@ -20,7 +21,5 @@ fi
 # Added by Toolbox App
 export PATH="$PATH:/Users/sean/Library/Application Support/JetBrains/Toolbox/scripts"
 
-# SDKMAN!
-export SDKMAN_DIR="$HOME/.sdkman"
-[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
-
+eval "$(/opt/homebrew/bin/mise activate zsh --shims)"
+[[ -o interactive ]] || export JAVA_HOME="$(/opt/homebrew/bin/mise where java 2>/dev/null)"
