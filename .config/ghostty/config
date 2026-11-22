@@ -1,0 +1,13 @@
+font-family = JetBrainsMono
+font-size = 12
+font-thicken = false
+
+window-padding-y = 8
+window-padding-x = 8
+cursor-style = block
+shell-integration-features = no-cursor
+
+macos-non-native-fullscreen = true
+macos-titlebar-style = hidden
+
+desktop-notifications = true
