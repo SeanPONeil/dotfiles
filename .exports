@@ -74,7 +74,6 @@ export PATH=$HOME/bin:$PATH
 export PATH=$HOME/.local/bin:$PATH
 
 export PATH=$HOME/.config/rofi/bin:$PATH                        # rofi scripts
-export PATH=$HOME/.fzf/bin:$PATH                                # fzf fuzzy finder
 export PATH=$HOME/.cargo/bin:$PATH                              # rust scripts
 export PATH=$GOBIN:$PATH                                        # go binaries
 export PATH=".:$PATH"                                           # gradle completion

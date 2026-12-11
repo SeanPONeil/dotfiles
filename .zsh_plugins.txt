@@ -12,6 +12,7 @@ ohmyzsh/ohmyzsh path:plugins/starship
 ohmyzsh/ohmyzsh path:plugins/aws
 ohmyzsh/ohmyzsh path:plugins/dotenv
 ohmyzsh/ohmyzsh path:plugins/fzf
+junegunn/fzf-git.sh
 
 aloxaf/fzf-tab
 
